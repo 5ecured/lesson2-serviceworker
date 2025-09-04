@@ -1,8 +1,7 @@
 {
     "manifest_version": 3,
-    "name": "service-worker name from manifest",
+    "name": "DOM Manipulation",
     "version": "1.0.0",
-    "description": "service-worker description from manifest",
     "action": {},
     "background": {
         "service_worker": "service-worker.js"
@@ -10,8 +9,5 @@
     "permissions": [
         "scripting",
         "activeTab"
-    ],
-    "host_permissions": [
-        "<all_urls>"
     ]
 }

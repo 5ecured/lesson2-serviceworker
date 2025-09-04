@@ -1,5 +1,9 @@
-console.log("[service worker loaded");
+console.log("service worker loaded");
 
 chrome.action.onClicked.addListener((tab) => {
-    console.log("onClicked fired, tab:", tab.url)
-})
+    // Inject our script into the current page
+    chrome.scripting.executeScript({
+        target: { tabId: tab.id },
+        files: ["content.js"]
+    });
+});
